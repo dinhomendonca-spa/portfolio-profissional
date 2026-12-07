@@ -14,15 +14,23 @@ export interface Project {
   github: string;
   demo: string;
   mobile: boolean;
+  quality?: {
+    metrics: {
+      value: string;
+      label: string;
+    }[];
+    ciUrl: string;
+    note: string;
+  };
 }
 
 export const projects: Project[] = [
   {
     id: "lojas-ai",
     name: "Lojas AI",
-    category: "SaaS | E-commerce",
+    category: "SaaS Multi-tenant | E-commerce",
     description:
-      "Plataforma SaaS para criação de lojas virtuais, gerenciamento de produtos, pedidos, pagamentos e integração com WhatsApp.",
+      "Plataforma Full Stack para criação e gerenciamento de lojas virtuais, com arquitetura multi-tenant, catálogo de produtos, checkout integrado e gestão de pedidos. A versão de desenvolvimento incorpora segurança transacional, controle de concorrência e testes automatizados.",
 
     images: [
       {
@@ -56,10 +64,20 @@ export const projects: Project[] = [
       "Tailwind CSS",
       "Asaas",
       "Mercado Pago",
+      "Docker",
+      "GitHub Actions",
     ],
 
     features: [
       "Arquitetura multi-tenant",
+      "Row Level Security (RLS)",
+      "Transações atômicas no PostgreSQL",
+      "Idempotência financeira",
+      "Controle de concorrência",
+      "Validação de assinatura de webhooks",
+      "Reconciliação financeira",
+      "Testes unitários automatizados",
+      "Integração contínua",
       "Painel administrativo",
       "Catálogo de produtos",
       "Carrinho de compras",
@@ -71,11 +89,36 @@ export const projects: Project[] = [
     ],
 
     github:
-      "https://github.com/dinhomendonca-spa/cardapio-ai",
+      "https://github.com/dinhomendonca-spa/lojas-ai/tree/fix/security-dependencies",
 
     demo: "https://visiteminhaloja.online",
 
     mobile: true,
+
+    quality: {
+      metrics: [
+        {
+          value: "116",
+          label: "Testes unitários aprovados",
+        },
+        {
+          value: "286",
+          label: "Verificações acumuladas",
+        },
+        {
+          value: "0",
+          label: "Vulnerabilidades reportadas pelo npm",
+        },
+        {
+          value: "41 s",
+          label: "Primeira execução do CI",
+        },
+      ],
+      ciUrl:
+        "https://github.com/dinhomendonca-spa/lojas-ai/actions/runs/47577011158",
+      note:
+        "Resultados registrados na versão de desenvolvimento. As verificações acumuladas incluem testes unitários, SQL, concorrência, HTTP e validações manuais. A demonstração online utiliza uma versão anterior.",
+    },
   },
 
   {

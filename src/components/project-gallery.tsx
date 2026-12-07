@@ -284,6 +284,51 @@ function ProjectCard({
           {project.description}
         </p>
 
+        {project.quality && (
+          <div className="my-6 rounded-2xl border border-cyan-400/20 bg-cyan-400/[0.025] p-4 sm:p-5">
+            <p className="mb-4 font-mono text-xs font-semibold tracking-wider text-cyan-400">
+              QUALIDADE E ENGENHARIA DE SOFTWARE
+            </p>
+
+            <div className="grid grid-cols-2 gap-3">
+              {project.quality.metrics.map((metric) => (
+                <div
+                  key={metric.label}
+                  className="min-w-0 rounded-xl border border-white/10 bg-slate-950/40 p-3 sm:p-4"
+                >
+                  <p className="text-2xl font-bold text-cyan-400">
+                    {metric.value}
+                  </p>
+
+                  <p className="mt-2 text-xs leading-relaxed text-slate-300">
+                    {metric.label}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-5 flex items-center gap-2 text-sm text-emerald-400">
+              <CheckCircle2 size={18} />
+              Pipeline de CI validado
+            </div>
+
+            <a
+              href={project.quality.ciUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex items-center gap-2 rounded-lg border border-cyan-400/20 px-4 py-3 text-sm text-cyan-300 transition hover:bg-cyan-400/10"
+            >
+              <GitBranch size={16} />
+              Ver evidência dos testes
+              <ArrowUpRight size={16} />
+            </a>
+
+            <p className="mt-4 text-xs leading-relaxed text-slate-400">
+              {project.quality.note}
+            </p>
+          </div>
+        )}
+
         <div className="my-6 flex flex-wrap gap-2">
           {project.technologies.map((tech) => (
             <span

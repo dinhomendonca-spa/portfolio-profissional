@@ -62,7 +62,7 @@ export default async function GithubProjects() {
 
                 <ArrowUpRight
                   size={20}
-                  className="text-slate-500 group-hover:text-cyan-400"
+                  className="text-slate-400 group-hover:text-cyan-400"
                 />
               </div>
 

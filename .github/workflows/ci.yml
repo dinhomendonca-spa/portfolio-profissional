@@ -1,0 +1,60 @@
+name: Portfolio - Continuous Integration
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portfolio-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Code Quality and Security
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    env:
+      CI: "true"
+      NEXT_TELEMETRY_DISABLED: "1"
+      NEXT_PUBLIC_SITE_URL: "https://portfolio-profissional-gold.vercel.app"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "26.13.1"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: ESLint
+        run: npx eslint . --max-warnings 0
+
+      - name: Security audit
+        run: npm audit --audit-level=low
+
+      - name: Production build
+        run: npm run build
+
+      - name: TypeScript
+        run: npx tsc --noEmit
+
+      - name: Validation summary
+        run: |
+          echo "## Portfolio CI - Validation successful" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Dependencies installed successfully" >> "$GITHUB_STEP_SUMMARY"
+          echo "- ESLint passed without warnings" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Security audit passed" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Production build passed" >> "$GITHUB_STEP_SUMMARY"
+          echo "- TypeScript validation passed" >> "$GITHUB_STEP_SUMMARY"

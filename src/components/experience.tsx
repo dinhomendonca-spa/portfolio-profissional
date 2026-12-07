@@ -13,7 +13,7 @@ const experiences = [
     period: "Desenvolvimento independente",
     icon: Code2,
     description:
-      "Desenvolvimento de aplicações web e plataformas SaaS, com foco em interfaces responsivas, integração de serviços, automação e soluções digitais.",
+      "Desenvolvimento independente de aplicações Full Stack e plataformas SaaS, com arquitetura multi-tenant, interfaces responsivas, integração de APIs, bancos de dados relacionais, segurança transacional, automação de processos, testes unitários e pipelines de integração contínua.",
     skills: [
       "Next.js",
       "React",
@@ -22,6 +22,12 @@ const experiences = [
       "PostgreSQL",
       "Supabase",
       "REST APIs",
+      "Docker",
+      "GitHub Actions",
+      "Testes automatizados",
+      "Row Level Security",
+      "Webhooks",
+      "Integração contínua",
       "Inteligência Artificial",
     ],
   },

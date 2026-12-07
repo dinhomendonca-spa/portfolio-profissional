@@ -17,11 +17,28 @@ interface Message {
 const knowledge = [
   {
     keywords: [
-      "formacao", "faculdade", "graduacao",
-      "senai", "estacio", "estudo"
+      "idioma", "ingles", "english",
+      "b1", "fluencia", "intermediario"
     ],
     answer:
-      "Jadson é bacharel em Sistemas de Informação pela Estácio, formado em 2019, e estudante de Desenvolvimento de Sistemas pelo SENAI.",
+      "Jadson possui inglês intermediário, nível B1, conforme sua autoavaliação pelo Quadro Europeu Comum de Referência para Línguas.",
+  },
+  {
+    keywords: [
+      "teste", "testes", "seguranca",
+      "pipeline", "ci", "vulnerabilidade",
+      "qualidade", "idempotencia", "concorrencia"
+    ],
+    answer:
+      "A versão de desenvolvimento do Lojas AI possui 116 testes unitários aprovados e 286 verificações acumuladas. O primeiro pipeline do GitHub Actions foi aprovado em 41 segundos, e a auditoria npm local não reportou vulnerabilidades. Consulte as evidências na seção de projetos. Esses resultados não representam garantia absoluta de segurança ou cobertura integral do código.",
+  },
+  {
+    keywords: [
+      "formacao", "faculdade", "graduacao",
+      "estacio", "bacharel", "estudo"
+    ],
+    answer:
+      "Jadson é bacharel em Sistemas de Informação pela Universidade Estácio de Sá, formado em 2019. Possui inglês intermediário, nível B1.",
   },
   {
     keywords: [
@@ -30,7 +47,7 @@ const knowledge = [
       "competencia", "habilidade"
     ],
     answer:
-      "Sua stack inclui Next.js, React, TypeScript, JavaScript, Node.js, PostgreSQL, Supabase, Tailwind CSS, Git e APIs REST.",
+      "Sua stack inclui Next.js, React, TypeScript, JavaScript, Node.js, PostgreSQL, Supabase, Tailwind CSS, Docker, Git, GitHub Actions e APIs REST.",
   },
   {
     keywords: [
@@ -38,7 +55,7 @@ const knowledge = [
       "checkout", "pagamento"
     ],
     answer:
-      "O Lojas AI é uma plataforma SaaS de comércio eletrônico, com catálogo, carrinho, checkout, gerenciamento de pedidos e integração de pagamentos.",
+      "O Lojas AI é uma plataforma SaaS multi-tenant de comércio eletrônico. Sua versão de desenvolvimento incorpora segurança transacional, RLS, idempotência, controle de concorrência, webhooks e reconciliação financeira. Foram registrados 116 testes unitários aprovados, 286 verificações acumuladas e uma execução bem-sucedida do GitHub Actions. As evidências estão disponíveis na seção de projetos.",
   },
   {
     keywords: [
@@ -92,6 +109,8 @@ const knowledge = [
 const suggestions = [
   "Qual é sua formação?",
   "Quais tecnologias utiliza?",
+  "Qual é seu nível de inglês?",
+  "Como valida a qualidade do código?",
   "Quais projetos desenvolveu?",
   "Está disponível para trabalho remoto?",
 ];
@@ -137,7 +156,7 @@ export default function AiAssistant() {
     {
       role: "assistant",
       content:
-        "Olá! Sou o JM.AI, assistente deste portfólio. Posso apresentar a formação, tecnologias e projetos do desenvolvedor.",
+        "Olá! Sou o JM.AI, assistente profissional deste portfólio. Posso apresentar informações sobre formação, idiomas, tecnologias, projetos, experiência e qualidade de software.",
     },
   ]);
 
@@ -285,8 +304,7 @@ export default function AiAssistant() {
           </form>
 
           <p className="px-3 pb-3 text-center text-[10px] text-slate-400">
-            Assistente baseado em informações
-            profissionais predefinidas.
+            Assistente informativo baseado em respostas predefinidas. Não utiliza IA generativa.
           </p>
         </div>
       )}

@@ -1,36 +1,206 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JM.DEV — Portfólio Profissional
 
-## Getting Started
+Portfólio de Jadson Freire de Mendonça, desenvolvedor Full Stack e Front-end, bacharel em Sistemas de Informação.
 
-First, run the development server:
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Demonstração
+
+- [Portfólio online](https://portfolio-profissional-gold.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/jadson-mendonca/)
+- [GitHub](https://github.com/dinhomendonca-spa)
+
+## Sobre o projeto
+
+Aplicação web desenvolvida para apresentar projetos autorais, competências técnicas, formação acadêmica e trajetória profissional.
+
+O projeto combina interfaces responsivas, animações, integração com a API do GitHub, acessibilidade, otimização de imagens e boas práticas de engenharia de software.
+
+## Indicadores de qualidade
+
+Resultados registrados pelo Lighthouse na build de produção local:
+
+| Categoria | Pontuação |
+|---|---:|
+| Performance | 100/100 |
+| Accessibility | 100/100 |
+| Best Practices | 96/100 |
+| SEO | 100/100 |
+| Média aritmética | 99/100 |
+
+### Validações técnicas
+
+- Zero vulnerabilidades reportadas na auditoria npm local.
+- ESLint aprovado sem erros ou avisos.
+- TypeScript aprovado sem erros.
+- Build de produção validada.
+- Pipeline de integração contínua configurado com GitHub Actions.
+
+As pontuações representam uma medição local e podem variar conforme o dispositivo, navegador e ambiente de hospedagem.
+
+## Funcionalidades
+
+- Interface responsiva com identidade visual futurista.
+- Animações e elementos interativos.
+- Galeria de projetos com carrossel e ampliação de imagens.
+- Integração dinâmica com a API do GitHub.
+- Indicadores técnicos e links para evidências de qualidade.
+- Assistente profissional baseado em respostas predefinidas.
+- Download de currículo em PDF.
+- Metadados Open Graph.
+- Sitemap e robots.txt.
+- Otimização responsiva de imagens.
+- Identificação acessível de elementos interativos.
+
+## Arquitetura
+
+```mermaid
+flowchart TD
+    A[Visitante] --> B[Next.js App Router]
+    B --> C[Componentes React]
+    B --> D[Camada de dados]
+    D --> E[GitHub REST API]
+    D --> F[Dados dos projetos]
+    C --> G[Galeria de projetos]
+    C --> H[Assistente profissional]
+    C --> I[Currículo e contato]
+    B --> J[SEO e metadados]
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Estrutura do projeto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+src/
+  app/
+    page.tsx
+    layout.tsx
+    globals.css
+    robots.ts
+    sitemap.ts
+  components/
+    ai-assistant.tsx
+    animated-background.tsx
+    contact.tsx
+    experience.tsx
+    github-projects.tsx
+    github-stats.tsx
+    profile-highlights.tsx
+    project-gallery.tsx
+    scroll-animation.tsx
+  lib/
+    github.ts
+    profile.ts
+    projects.ts
+    site.ts
+public/
+.github/
+  workflows/
+    ci.yml
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Projetos em destaque
 
-## Learn More
+### Lojas AI
 
-To learn more about Next.js, take a look at the following resources:
+Plataforma SaaS multi-tenant de comércio eletrônico.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+A versão de desenvolvimento incorpora:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Segurança transacional.
+- Row Level Security.
+- Idempotência financeira.
+- Controle de concorrência.
+- Validação de assinatura de webhooks.
+- Reconciliação financeira.
+- 116 testes unitários aprovados.
+- 286 verificações acumuladas, incluindo validações manuais, HTTP e SQL.
+- Pipeline de integração contínua validado.
 
-## Deploy on Vercel
+[Código-fonte atualizado](https://github.com/dinhomendonca-spa/lojas-ai/tree/fix/security-dependencies)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+[Evidência do GitHub Actions](https://github.com/dinhomendonca-spa/lojas-ai/actions/runs/47577011158)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+As melhorias financeiras descritas pertencem à versão de desenvolvimento e ainda não foram integralmente publicadas em produção.
+
+### Atende AI
+
+Plataforma de automação de atendimento pelo WhatsApp, gerenciamento de conversas, leads e assistentes virtuais.
+
+[Repositório](https://github.com/dinhomendonca-spa/atende-ai)
+
+### ConnectAI
+
+Aplicação web voltada à integração de serviços digitais e comunicação.
+
+### Criador de Sites
+
+Plataforma multisite para criação e personalização de páginas profissionais.
+
+## Executar localmente
+
+```bash
+git clone https://github.com/dinhomendonca-spa/portfolio-profissional.git
+cd portfolio-profissional
+npm ci
+npm run dev
+```
+
+Acesse http://localhost:3000.
+
+### Variáveis de ambiente
+
+Configuração opcional em `.env.local`:
+
+```env
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
+```
+
+Em produção, utilize o endereço público do portfólio.
+
+## Verificações de qualidade
+
+```bash
+npm audit --audit-level=low
+npx eslint . --max-warnings 0
+npm run build
+npx tsc --noEmit
+```
+
+## Integração contínua
+
+O workflow do GitHub Actions está configurado para validar:
+
+1. Instalação de dependências.
+2. ESLint.
+3. Auditoria de segurança.
+4. Build de produção.
+5. TypeScript.
+
+A execução remota do pipeline será validada após a publicação da branch.
+
+## Limitações e evolução
+
+- A integração com o GitHub depende da disponibilidade e dos limites da API pública.
+- O assistente profissional utiliza respostas predefinidas, sem IA generativa.
+- As métricas do Lighthouse representam avaliações automatizadas e não substituem testes manuais.
+- A cobertura de testes automatizados específicos do portfólio poderá ser ampliada futuramente.
+
+## Autor
+
+**Jadson Freire de Mendonça**
+
+Desenvolvedor Full Stack | Front-end
+
+Bacharel em Sistemas de Informação — Universidade Estácio de Sá.
+
+Inglês B1 — Intermediário.
+
+Disponível para oportunidades de trabalho remoto.
+
+- [LinkedIn](https://www.linkedin.com/in/jadson-mendonca/)
+- [GitHub](https://github.com/dinhomendonca-spa)
+- [Portfólio](https://portfolio-profissional-gold.vercel.app/)

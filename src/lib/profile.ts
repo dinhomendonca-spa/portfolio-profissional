@@ -18,6 +18,8 @@ export const profile = {
 
   workMode: "Remoto",
 
+  englishLevel: "B1 - Intermediário",
+
   description:
-    "Desenvolvedor de aplicações web, plataformas SaaS, automação e integrações com inteligência artificial.",
+    "Desenvolvedor de aplicações web e plataformas SaaS, com experiência prática em projetos autorais, integração de APIs, bancos de dados relacionais, automação, segurança de aplicações, testes automatizados e integração contínua.",
 };

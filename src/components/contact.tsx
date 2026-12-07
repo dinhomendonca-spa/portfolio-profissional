@@ -107,7 +107,7 @@ export default function Contact() {
 
                 <ArrowUpRight
                   size={18}
-                  className="text-slate-500 group-hover:text-cyan-400"
+                  className="text-slate-400 group-hover:text-cyan-400"
                 />
               </div>
 

@@ -9,9 +9,6 @@ import {
   ArrowUpRight,
   Download,
   Code2,
-  Database,
-  Bot,
-  Globe,
   Terminal,
   MapPin,
   Briefcase,
@@ -30,33 +27,6 @@ const technologies = [
   "Tailwind CSS",
   "Git",
   "REST APIs",
-];
-
-const projects = [
-  {
-    name: "Lojas AI",
-    description:
-      "Plataforma SaaS para criação de lojas virtuais, gerenciamento de produtos, pedidos e pagamentos.",
-    icon: Globe,
-    technologies: ["Next.js", "Supabase", "TypeScript"],
-    link: "https://github.com/dinhomendonca-spa/cardapio-ai",
-  },
-  {
-    name: "Atende AI",
-    description:
-      "Sistema de automação de atendimento pelo WhatsApp com integração de inteligência artificial.",
-    icon: Bot,
-    technologies: ["Next.js", "Node.js", "WhatsApp API"],
-    link: "https://github.com/dinhomendonca-spa/atende-ai",
-  },
-  {
-    name: "ConnectAI",
-    description:
-      "Aplicação web com autenticação e integração de serviços digitais.",
-    icon: Database,
-    technologies: ["React", "Supabase", "TypeScript"],
-    link: "https://github.com/dinhomendonca-spa",
-  },
 ];
 
 
@@ -93,7 +63,7 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
             className="text-slate-300 hover:text-cyan-400"
-          >
+           aria-label="Acessar perfil profissional no GitHub">
             <Github size={22} />
           </a>
         </nav>
@@ -108,6 +78,7 @@ export default function Home() {
                   src="/profile.jpg"
                   alt="Foto de Jadson Mendonça"
                   fill
+                  sizes="(min-width: 768px) 176px, 128px"
                   className="object-cover"
                   priority
                 />
@@ -216,11 +187,7 @@ export default function Home() {
         </h2>
 
         <p className="max-w-3xl leading-loose text-slate-400">
-          Bacharel em Sistemas de Informação e estudante de Desenvolvimento de
-          Sistemas pelo SENAI. Tenho experiência no desenvolvimento de
-          aplicações web, integração de APIs, bancos de dados e automação de
-          processos. Busco oportunidades para aplicar meus conhecimentos em
-          projetos de tecnologia, desenvolvimento de software e suporte técnico.
+          Bacharel em Sistemas de Informação, com experiência prática em projetos Full Stack, desenvolvimento de aplicações web, integração de APIs, bancos de dados relacionais e automação de processos. Desenvolvo soluções utilizando React, Next.js, TypeScript, PostgreSQL e Supabase, aplicando boas práticas de segurança, testes automatizados e integração contínua. Busco oportunidades remotas em desenvolvimento de software.
         </p>
       </section>
 
@@ -260,7 +227,7 @@ export default function Home() {
         </p>
 
         <h2 className="mb-10 text-4xl font-bold">
-          Formação profissional
+          Formação e idiomas
         </h2>
 
         <div className="space-y-5">
@@ -273,11 +240,11 @@ export default function Home() {
           </div>
 
           <div className="rounded-xl border border-white/10 p-6">
-            <span className="text-sm text-cyan-400">Em andamento</span>
+            <span className="text-sm text-cyan-400">Nível B1</span>
             <h3 className="mt-2 text-xl font-bold">
-              Técnico em Desenvolvimento de Sistemas
+              Inglês — Intermediário
             </h3>
-            <p className="mt-2 text-slate-400">SENAI</p>
+            <p className="mt-2 text-slate-400">Quadro Europeu Comum de Referência para Línguas (CEFR)</p>
           </div>
         </div>
       </section>
@@ -289,7 +256,7 @@ export default function Home() {
 
       <footer className="border-t border-white/10 px-6 py-10">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-5">
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-slate-400">
             © 2026 Jadson Mendonça. Desenvolvido com
             Next.js.
           </p>
@@ -299,7 +266,7 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
             className="text-slate-400 hover:text-cyan-400"
-          >
+           aria-label="Acessar perfil profissional no GitHub">
             <Github size={24} />
           </a>
         </div>

@@ -1,5 +1,6 @@
 
 import type { Metadata } from "next";
+import { siteUrl } from "@/lib/site";
 
 import AnimatedBackground from "@/components/animated-background";
 import ScrollAnimation from "@/components/scroll-animation";
@@ -7,15 +8,13 @@ import AiAssistant from "@/components/ai-assistant";
 
 import "./globals.css";
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  "http://localhost:3000";
+
 
 const title =
   "Jadson Mendonça | Desenvolvedor Full Stack & Front-end";
 
 const description =
-  "Bacharel em Sistemas de Informação e desenvolvedor de aplicações web, plataformas SaaS, automação e inteligência artificial. Conheça meus projetos, currículo e competências em React, Next.js, TypeScript e Node.js.";
+  "Desenvolvedor Full Stack e Front-end, bacharel em Sistemas de Informação. Projetos autorais com React, Next.js, TypeScript, Node.js, PostgreSQL, Supabase, testes automatizados e integração contínua. Disponível para oportunidades remotas.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -50,6 +49,11 @@ export const metadata: Metadata = {
     "Node.js",
     "PostgreSQL",
     "Supabase",
+    "Docker",
+    "GitHub Actions",
+    "Testes automatizados",
+    "Integração contínua",
+    "Segurança de aplicações",
     "SaaS",
     "Automação",
     "Inteligência Artificial",
