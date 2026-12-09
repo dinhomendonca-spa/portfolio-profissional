@@ -1,6 +1,6 @@
 # JM.DEV — Portfólio Profissional
 
-Portfólio de Jadson Freire de Mendonça, desenvolvedor Full Stack e Front-end, bacharel em Sistemas de Informação.
+Portfólio de Jadson Freire de Mendonça, desenvolvedor Full Stack Júnior com IA, bacharel em Sistemas de Informação.
 
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)](https://react.dev/)
