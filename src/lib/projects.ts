@@ -206,34 +206,7 @@ export const projects: Project[] = [
     },
   },
 
-  {
-    id: "criador-de-sites",
-    name: "Criador de Sites",
-    category: "SaaS | Desenvolvimento Web",
-    description:
-      "Plataforma multisite para criação e personalização de páginas profissionais.",
 
-    images: [],
-
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "React",
-      "PostgreSQL",
-      "Neon",
-    ],
-
-    features: [
-      "Editor de conteúdo",
-      "Arquitetura multisite",
-      "Personalização visual",
-      "Otimização SEO",
-    ],
-
-    github: "",
-    demo: "",
-    mobile: false,
-  },
 
   {
     id: "connect-ai",
@@ -281,3 +254,4 @@ export const projects: Project[] = [
     },
   },
 ];
+

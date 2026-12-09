@@ -16,17 +16,84 @@ import {
   GitBranch as Github,
 } from "lucide-react";
 
-const technologies = [
-  "TypeScript",
-  "JavaScript",
-  "React",
-  "Next.js",
-  "Node.js",
-  "PostgreSQL",
-  "Supabase",
-  "Tailwind CSS",
-  "Git",
-  "REST APIs",
+const technologyGroups = [
+  {
+    title: "Front-end",
+    items: [
+      "React", "Next.js", "TypeScript",
+      "JavaScript", "Tailwind CSS",
+      "Design responsivo",
+    ],
+  },
+  {
+    title: "Back-end e integrações",
+    items: [
+      "Node.js", "Python", "REST APIs",
+      "Socket.IO", "Webhooks",
+      "WhatsApp Cloud API", "Asaas",
+      "Mercado Pago",
+    ],
+  },
+  {
+    title: "Banco de dados",
+    items: [
+      "PostgreSQL", "Supabase", "SQL",
+      "Migrations", "Constraints",
+      "Índices", "Transações",
+    ],
+  },
+  {
+    title: "Segurança de aplicações",
+    items: [
+      "Autenticação", "Autorização",
+      "Row Level Security", "HMAC",
+      "Rate limiting", "Validação de entradas",
+      "Auditoria de dependências",
+    ],
+  },
+  {
+    title: "Testes e qualidade de software",
+    items: [
+      "Testes unitários",
+      "Testes de integração",
+      "Testes de concorrência",
+      "Testes HTTP",
+      "Verificações SQL",
+      "Testes funcionais",
+      "Node.js Test Runner",
+    ],
+  },
+  {
+    title: "DevOps e ferramentas",
+    items: [
+      "Git", "GitHub", "Docker",
+      "GitHub Actions",
+      "Integração contínua (CI)",
+      "Vercel", "PowerShell",
+      "npm",
+    ],
+  },
+  {
+    title: "Engenharia de software",
+    items: [
+      "Idempotência", "Concorrência",
+      "Integridade transacional",
+      "ESLint", "Lighthouse",
+      "Arquitetura de software",
+      "Documentação técnica",
+      "Depuração de código",
+    ],
+  },
+  {
+    title: "Inteligência artificial e multimídia",
+    items: [
+      "Integração de APIs de IA",
+      "Ollama", "Automação",
+      "Transcrição de áudio",
+      "WebRTC", "MediaRecorder",
+      "FFmpeg.wasm",
+    ],
+  },
 ];
 
 
@@ -95,7 +162,7 @@ export default function Home() {
                     </h1>
 
                     <p className="mt-2 text-base text-slate-300 md:text-lg">
-                      Desenvolvedor Full Stack | Analista de Sistemas
+                      Desenvolvedor Full Stack | Bacharel em Sistemas de Informação
                     </p>
                   </div>
 
@@ -126,15 +193,13 @@ export default function Home() {
 
                 <div className="space-y-3">
                   <p className="max-w-3xl leading-relaxed text-slate-300">
-                    Desenvolvo aplicações web, soluções SaaS, automações e
-                    integrações com inteligência artificial, transformando
-                    necessidades reais em software funcional e escalável.
+                    Desenvolvo aplicações web, plataformas SaaS e integrações com inteligência artificial, aplicando práticas de segurança, testes automatizados, arquitetura de software e integração contínua.
                   </p>
 
                   <div className="flex flex-wrap gap-4 text-sm text-slate-400">
                     <span className="inline-flex items-center gap-2">
                       <Briefcase size={16} className="text-cyan-400" />
-                      Open to Work
+                      Disponível para trabalho remoto
                     </span>
 
                     <span className="inline-flex items-center gap-2">
@@ -187,7 +252,7 @@ export default function Home() {
         </h2>
 
         <p className="max-w-3xl leading-loose text-slate-400">
-          Bacharel em Sistemas de Informação, com experiência prática em projetos Full Stack, desenvolvimento de aplicações web, integração de APIs, bancos de dados relacionais e automação de processos. Desenvolvo soluções utilizando React, Next.js, TypeScript, PostgreSQL e Supabase, aplicando boas práticas de segurança, testes automatizados e integração contínua. Busco oportunidades remotas em desenvolvimento de software.
+          Bacharel em Sistemas de Informação, com experiência prática em desenvolvimento independente de aplicações Full Stack e plataformas SaaS. Minha atuação abrange interfaces responsivas, APIs REST, bancos de dados relacionais, segurança de aplicações, testes automatizados, integridade transacional e publicação em ambientes cloud. Nos projetos Lojas AI, Atende AI e ConnectAI, apliquei práticas de engenharia de software, auditoria de dependências, testes de integração, controle de concorrência, Docker e GitHub Actions. Busco oportunidades remotas em desenvolvimento Front-end e Full Stack.
         </p>
       </section>
 
@@ -203,15 +268,30 @@ export default function Home() {
           Tecnologias e ferramentas
         </h2>
 
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-5">
-          {technologies.map((technology) => (
-            <div
-              key={technology}
-              className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.025] p-4 transition hover:border-cyan-400/50"
+        <div className="grid gap-5 md:grid-cols-2">
+          {technologyGroups.map((group) => (
+            <article
+              key={group.title}
+              className="rounded-2xl border border-white/10 bg-white/[0.025] p-6 transition hover:border-cyan-400/40"
             >
-              <Code2 size={18} className="text-cyan-400" />
-              <span className="text-sm">{technology}</span>
-            </div>
+              <div className="mb-5 flex items-center gap-3">
+                <Code2 size={22} className="text-cyan-400" />
+                <h3 className="text-lg font-semibold text-white">
+                  {group.title}
+                </h3>
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                {group.items.map((technology) => (
+                  <span
+                    key={technology}
+                    className="rounded-lg border border-cyan-400/15 bg-cyan-400/5 px-3 py-2 text-sm text-slate-300"
+                  >
+                    {technology}
+                  </span>
+                ))}
+              </div>
+            </article>
           ))}
         </div>
       </section>

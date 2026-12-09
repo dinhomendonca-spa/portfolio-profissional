@@ -179,10 +179,6 @@ no navegador. Chamadas remotas e serviços reais de IA
 não estão disponíveis na versão demonstrativa.
 
 
-### Criador de Sites
-
-Plataforma multisite para criação e personalização de páginas profissionais.
-
 ## Executar localmente
 
 ```bash
@@ -247,4 +243,50 @@ Disponível para oportunidades de trabalho remoto.
 - [LinkedIn](https://www.linkedin.com/in/jadson-mendonca/)
 - [GitHub](https://github.com/dinhomendonca-spa)
 - [Portfólio](https://portfolio-profissional-gold.vercel.app/)
+
+
+
+## Experiência prática em engenharia de software
+
+### Desenvolvimento
+- Next.js, React, TypeScript, JavaScript e Tailwind CSS.
+- Node.js, Python e APIs REST.
+- PostgreSQL, Supabase, migrations e integridade relacional.
+
+### Segurança de aplicações
+- Autenticação e controle de acesso.
+- Row Level Security e revisão de privilégios PostgreSQL.
+- Validação de webhooks com HMAC.
+- Rate limiting e validação de entradas.
+- Idempotência, transações e controle de concorrência.
+- Auditoria e atualização de dependências.
+
+### Qualidade de software
+- Testes unitários e de integração.
+- Testes HTTP, Socket.IO e verificações SQL.
+- Testes funcionais em aplicações publicadas.
+- ESLint, TypeScript e Lighthouse.
+
+### DevOps e ferramentas
+- Git, GitHub, branches e controle de versão.
+- Docker para ambientes isolados de desenvolvimento e testes.
+- GitHub Actions para integração contínua.
+- Vercel para publicação de aplicações web.
+- Documentação técnica e diagramas de arquitetura.
+
+### Evidências técnicas
+
+| Projeto | Verificações acumuladas |
+| --- | ---: |
+| Lojas AI | 286 |
+| Atende AI | 70 |
+| ConnectAI | 66 |
+| Total | 422 |
+
+Os resultados incluem testes automatizados, verificações SQL
+e validações manuais acumuladas. Não representam cobertura
+de código nem certificação de segurança para produção.
+
+Experiência adquirida por meio de projetos autorais,
+desenvolvimento independente e validação prática.
 

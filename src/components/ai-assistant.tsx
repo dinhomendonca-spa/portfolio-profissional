@@ -17,25 +17,34 @@ interface Message {
 const knowledge = [
   {
     keywords: [
+      "connectai", "connect ai", "webrtc",
+      "videoconferencia", "gravacao", "studio",
+    ],
+    answer:
+      "O ConnectAI é uma plataforma de comunicação e produção audiovisual com Next.js, TypeScript, Node.js, Socket.IO, WebRTC, Supabase e FFmpeg.wasm. Possui 30 testes automatizados aprovados, 36 verificações de privilégios SQL e 6 tabelas com RLS ativo. Sua demonstração pública permite compartilhamento de tela, gravação e edição local de vídeo em connect-ai-demo.vercel.app. Chamadas remotas e serviços reais de IA não estão disponíveis na demonstração.",
+  },
+  {
+    keywords: [
       "idioma", "ingles", "english",
-      "b1", "fluencia", "intermediario"
+      "b1", "fluencia", "intermediario",
     ],
     answer:
       "Jadson possui inglês intermediário, nível B1, conforme sua autoavaliação pelo Quadro Europeu Comum de Referência para Línguas.",
   },
   {
     keywords: [
-      "teste", "testes", "seguranca",
-      "pipeline", "ci", "vulnerabilidade",
-      "qualidade", "idempotencia", "concorrencia"
+      "teste", "testes", "qa", "seguranca",
+      "pipeline", "vulnerabilidade", "qualidade",
+      "idempotencia", "concorrencia", "hmac",
+      "rls", "auditoria",
     ],
     answer:
-      "O Lojas AI possui 116 testes unitários aprovados e 286 verificações acumuladas. O Atende AI possui 43 testes versionados e 70 verificações acumuladas. As primeiras execuções do GitHub Actions foram aprovadas em 41 e 32 segundos, respectivamente. As últimas auditorias npm locais não reportaram vulnerabilidades. Consulte as evidências na seção de projetos. Esses resultados não representam garantia absoluta de segurança ou cobertura integral do código.",
+      "Nos três projetos autorais foram registradas 422 verificações técnicas acumuladas: 286 no Lojas AI, 70 no Atende AI e 66 no ConnectAI. A experiência inclui testes unitários, integração HTTP e Socket.IO, verificações SQL, concorrência, segurança e testes funcionais. Os três projetos possuem execuções aprovadas no GitHub Actions. As últimas auditorias npm não reportaram vulnerabilidades. Os números incluem verificações manuais e não representam cobertura integral ou certificação de segurança.",
   },
   {
     keywords: [
       "formacao", "faculdade", "graduacao",
-      "estacio", "bacharel", "estudo"
+      "estacio", "bacharel", "estudo",
     ],
     answer:
       "Jadson é bacharel em Sistemas de Informação pela Universidade Estácio de Sá, formado em 2019. Possui inglês intermediário, nível B1.",
@@ -44,74 +53,93 @@ const knowledge = [
     keywords: [
       "tecnologia", "stack", "linguagem",
       "react", "typescript", "programacao",
-      "competencia", "habilidade"
+      "competencia", "habilidade", "python",
     ],
     answer:
-      "Sua stack inclui Next.js, React, TypeScript, JavaScript, Node.js, PostgreSQL, Supabase, Tailwind CSS, Docker, Git, GitHub Actions e APIs REST.",
+      "Sua stack inclui React, Next.js, TypeScript, JavaScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase, APIs REST, Socket.IO e WebRTC. Também possui experiência prática em Docker, Git, GitHub Actions, Vercel, segurança de aplicações, testes automatizados, integrações de IA e processamento audiovisual.",
+  },
+  {
+    keywords: [
+      "devops", "docker", "github actions",
+      "integracao continua", "deploy",
+      "vercel", "cloud", "ci/cd",
+    ],
+    answer:
+      "Sua experiência prática em DevOps inclui ambientes isolados com Docker, controle de versão com Git, branches e merges, pipelines GitHub Actions, verificações de TypeScript e ESLint, auditoria npm, testes automatizados e publicação de aplicações na Vercel.",
+  },
+  {
+    keywords: [
+      "banco", "database", "postgresql",
+      "supabase", "sql", "migrations",
+    ],
+    answer:
+      "Possui experiência prática em bancos de dados relacionais PostgreSQL e Supabase, incluindo modelagem, consultas SQL, migrations, índices, constraints, Row Level Security, controle de privilégios, transações, idempotência e testes de concorrência.",
   },
   {
     keywords: [
       "lojas", "e-commerce", "comercio",
-      "checkout", "pagamento"
+      "checkout", "pagamento",
     ],
     answer:
-      "O Lojas AI é uma plataforma SaaS multi-tenant de comércio eletrônico. Sua versão de desenvolvimento incorpora segurança transacional, RLS, idempotência, controle de concorrência, webhooks e reconciliação financeira. Foram registrados 116 testes unitários aprovados, 286 verificações acumuladas e uma execução bem-sucedida do GitHub Actions. As evidências estão disponíveis na seção de projetos.",
+      "O Lojas AI é uma plataforma SaaS multi-tenant de comércio eletrônico. A versão de desenvolvimento incorpora RLS, idempotência, segurança transacional, controle de concorrência, webhooks e reconciliação financeira. Foram registrados 116 testes unitários e 286 verificações acumuladas. As melhorias estão documentadas no GitHub; a aplicação integral em produção não foi validada.",
   },
   {
     keywords: [
       "atende", "whatsapp", "automacao",
-      "inteligencia artificial"
+      "inteligencia artificial",
     ],
     answer:
-      "O Atende AI é um CRM inteligente desenvolvido com Next.js, TypeScript, PostgreSQL, Supabase, Python e Ollama. Sua versão de desenvolvimento possui autenticação administrativa, proteção criptográfica de webhooks, 43 testes versionados e 70 verificações acumuladas. A primeira execução do GitHub Actions foi aprovada em 32 segundos. A demonstração pública utiliza dados fictícios e respostas simuladas e está disponível em atende-ai-jadson.vercel.app.",
+      "O Atende AI é um CRM inteligente desenvolvido com Next.js, TypeScript, PostgreSQL, Supabase, Python e Ollama. Possui proteção criptográfica de webhooks, autenticação administrativa, 43 testes versionados e 70 verificações acumuladas. A demonstração pública utiliza dados fictícios e respostas simuladas em atende-ai-jadson.vercel.app.",
   },
   {
     keywords: [
       "projeto", "portfolio", "sistema",
-      "aplicativo"
+      "aplicativo",
     ],
     answer:
-      "Seus projetos autorais incluem Lojas AI, Atende AI, ConnectAI e uma plataforma multisite para criação de páginas profissionais.",
+      "Os principais projetos apresentados neste portfólio são Lojas AI, Atende AI e ConnectAI. Cada projeto reúne descrição técnica, tecnologias, evidências de qualidade e links para consulta.",
   },
   {
     keywords: [
       "remoto", "vaga", "contratacao",
-      "disponivel", "oportunidade"
+      "disponivel", "oportunidade",
     ],
     answer:
-      "Jadson busca oportunidades de trabalho remoto nas áreas de desenvolvimento Full Stack, Front-end e tecnologia.",
+      "Jadson busca oportunidades de trabalho remoto em desenvolvimento Front-end, Full Stack e tecnologia.",
   },
   {
     keywords: [
-      "experiencia", "carreira", "profissional",
-      "trabalho"
+      "experiencia", "carreira",
+      "profissional", "trabalho",
     ],
     answer:
-      "Sua trajetória inclui desenvolvimento independente de software, atuação no serviço público municipal e experiência anterior em análise comercial e indicadores de vendas.",
+      "Sua trajetória inclui desenvolvimento independente de software, atuação no serviço público municipal e experiência anterior em análise comercial. Nos projetos autorais desenvolveu competências em arquitetura, programação Full Stack, segurança, testes, bancos de dados, integrações e DevOps. Essa experiência técnica é demonstrada por código, documentação e validações disponíveis no portfólio.",
   },
   {
     keywords: [
-      "github", "repositorio", "codigo"
+      "github", "repositorio", "codigo",
     ],
     answer:
-      "O GitHub profissional está disponível em github.com/dinhomendonca-spa. Você também pode consultar os repositórios diretamente neste portfólio.",
+      "O GitHub profissional está disponível em github.com/dinhomendonca-spa. Consulte os repositórios e as evidências técnicas diretamente nos projetos deste portfólio.",
   },
   {
     keywords: [
       "contato", "email", "linkedin",
-      "curriculo", "telefone"
+      "curriculo", "telefone",
     ],
     answer:
-      "Você pode consultar os canais profissionais e baixar o currículo em PDF na seção de contato deste portfólio.",
+      "Você pode consultar os canais profissionais e baixar o currículo atualizado em PDF neste portfólio.",
   },
 ];
 
 const suggestions = [
-  "Qual é sua formação?",
   "Quais tecnologias utiliza?",
-  "Qual é seu nível de inglês?",
+  "Qual é sua experiência profissional?",
   "Como valida a qualidade do código?",
+  "Possui experiência com DevOps?",
   "Quais projetos desenvolveu?",
+  "Qual é sua experiência com bancos de dados?",
+  "O que é o ConnectAI?",
   "Está disponível para trabalho remoto?",
 ];
 
@@ -124,6 +152,14 @@ function normalize(value: string) {
 
 function getAnswer(question: string) {
   const normalized = normalize(question);
+
+  if (/\bconnect[\s-]*ai\b/.test(normalized)) {
+    const project = knowledge.find(
+      (item) => item.keywords.includes("connectai")
+    );
+
+    if (project) return project.answer;
+  }
 
   // Priorizar perguntas sobre projetos específicos.
 
@@ -348,3 +384,4 @@ export default function AiAssistant() {
     </div>
   );
 }
+
