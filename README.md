@@ -232,7 +232,7 @@ O pipeline foi validado remotamente pelo GitHub Actions na branch principal.
 
 **Jadson Freire de Mendonça**
 
-Desenvolvedor Full Stack | Front-end
+Desenvolvedor Full Stack Júnior | IA, Next.js, TypeScript, Python | Remoto
 
 Bacharel em Sistemas de Informação — Universidade Estácio de Sá.
 
