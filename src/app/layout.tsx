@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { siteUrl } from "@/lib/site";
 
@@ -11,10 +10,10 @@ import "./globals.css";
 
 
 const title =
-  "Jadson Mendonça | Desenvolvedor Full Stack & Front-end";
+  "Jadson Mendonça | Desenvolvedor Full Stack Júnior | IA, Next.js, TypeScript, Python | Remoto";
 
 const description =
-  "Desenvolvedor Full Stack e Front-end, bacharel em Sistemas de Informação. Projetos autorais com React, Next.js, TypeScript, Node.js, PostgreSQL, Supabase, testes automatizados e integração contínua. Disponível para oportunidades remotas.";
+  "Desenvolvedor Full Stack Júnior com IA, bacharel em Sistemas de Informação. Projetos autorais com React, Next.js, TypeScript, Python, Ollama, PostgreSQL, Supabase, testes automatizados e integração contínua. Disponível para oportunidades remotas.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -59,6 +58,12 @@ export const metadata: Metadata = {
     "Inteligência Artificial",
     "Desenvolvedor Remoto",
     "Desenvolvedor Júnior",
+    "Desenvolvedor com IA Júnior",
+    "Desenvolvedor de IA Júnior",
+    "IA Generativa",
+    "Ollama",
+    "LLM",
+    "Agentes de IA",
     "Portfólio de Desenvolvimento",
   ],
 
@@ -91,7 +96,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Jadson Mendonça - Desenvolvedor Full Stack",
+        alt: "Jadson Mendonça - Desenvolvedor Full Stack Júnior com IA",
       },
     ],
   },
