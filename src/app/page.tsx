@@ -162,7 +162,7 @@ export default function Home() {
                     </h1>
 
                     <p className="mt-2 text-base text-slate-300 md:text-lg">
-                      Desenvolvedor Full Stack | Bacharel em Sistemas de Informação
+                      Desenvolvedor Full Stack Júnior | IA, Next.js, TypeScript, Python | Remoto
                     </p>
                   </div>
 
@@ -252,7 +252,7 @@ export default function Home() {
         </h2>
 
         <p className="max-w-3xl leading-loose text-slate-400">
-          Bacharel em Sistemas de Informação, com experiência prática em desenvolvimento independente de aplicações Full Stack e plataformas SaaS. Minha atuação abrange interfaces responsivas, APIs REST, bancos de dados relacionais, segurança de aplicações, testes automatizados, integridade transacional e publicação em ambientes cloud. Nos projetos Lojas AI, Atende AI e ConnectAI, apliquei práticas de engenharia de software, auditoria de dependências, testes de integração, controle de concorrência, Docker e GitHub Actions. Busco oportunidades remotas em desenvolvimento Front-end e Full Stack.
+          Bacharel em Sistemas de Informação, com experiência prática em desenvolvimento independente de aplicações Full Stack e plataformas SaaS. Minha atuação abrange interfaces responsivas, APIs REST, bancos de dados relacionais, segurança de aplicações, testes automatizados, integridade transacional e publicação em ambientes cloud. Nos projetos Lojas AI, Atende AI e ConnectAI, apliquei práticas de engenharia de software, auditoria de dependências, testes de integração, controle de concorrência, Docker e GitHub Actions. Busco oportunidades remotas em desenvolvimento Full Stack Júnior com IA.
         </p>
       </section>
 
