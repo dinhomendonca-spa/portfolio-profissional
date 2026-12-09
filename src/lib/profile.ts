@@ -1,8 +1,7 @@
-
 export const profile = {
   name: "Jadson Freire de Mendonça",
 
-  title: "Desenvolvedor Full Stack | Front-end",
+  title: "Desenvolvedor Full Stack Júnior | IA, Next.js, TypeScript, Python | Remoto",
 
   location: "São Pedro da Aldeia - RJ, Brasil",
 
@@ -21,5 +20,5 @@ export const profile = {
   englishLevel: "B1 - Intermediário",
 
   description:
-    "Desenvolvedor de aplicações web e plataformas SaaS, com experiência prática em projetos autorais, integração de APIs, bancos de dados relacionais, automação, segurança de aplicações, testes automatizados e integração contínua.",
+    "Desenvolvedor de aplicações web e plataformas SaaS com inteligência artificial, com experiência prática em projetos autorais, integração de APIs, bancos de dados relacionais, automação, segurança de aplicações, testes automatizados e integração contínua.",
 };
