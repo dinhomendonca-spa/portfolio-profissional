@@ -122,48 +122,89 @@ export const projects: Project[] = [
   },
 
   {
-  id: "atende-ai",
-  name: "Atende AI",
-  category: "Inteligência Artificial | Automação",
+    id: "atende-ai",
+    name: "Atende AI",
+    category: "Full Stack | CRM | Inteligência Artificial",
 
-  description:
-    "Plataforma de atendimento inteligente pelo WhatsApp, com automação de conversas, gerenciamento de leads e configuração de assistentes virtuais.",
+    description:
+      "CRM inteligente para automação de atendimento comercial, gerenciamento de leads e integração com WhatsApp. A versão de desenvolvimento incorpora autenticação administrativa, segurança de webhooks, inteligência artificial local, transcrição de áudio e testes automatizados.",
 
-  images: [
-    {
-      src: "/projects/atende-ai/01.png",
-      alt: "Interface do sistema Atende AI",
+    images: [
+      {
+        src: "/projects/atende-ai/01.png",
+        alt: "Interface do sistema Atende AI",
+      },
+    ],
+
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Supabase",
+      "Python",
+      "Ollama",
+      "Faster Whisper",
+      "WhatsApp Cloud API",
+      "REST API",
+      "Docker",
+      "GitHub Actions",
+    ],
+
+    features: [
+      "CRM e gerenciamento de leads",
+      "Funil comercial",
+      "Histórico de conversas",
+      "Autenticação com Supabase Auth",
+      "Autorização administrativa no servidor",
+      "Validação HMAC-SHA256 de webhooks",
+      "Autenticação entre serviços internos",
+      "Row Level Security (RLS)",
+      "Integridade referencial PostgreSQL",
+      "Índices únicos contra duplicidades",
+      "Inteligência artificial local com Ollama",
+      "Transcrição de áudio com Faster Whisper",
+      "Integração com WhatsApp Cloud API",
+      "Monitoramento por Server-Sent Events",
+      "Testes unitários e SQL",
+      "Integração contínua com GitHub Actions",
+      "Demonstração pública interativa",
+    ],
+
+    github:
+      "https://github.com/dinhomendonca-spa/atende-ai/tree/fix/atende-quality",
+
+    demo: "https://atende-ai-jadson.vercel.app",
+
+    mobile: false,
+
+    quality: {
+      metrics: [
+        {
+          value: "43",
+          label: "Testes versionados",
+        },
+        {
+          value: "70",
+          label: "Verificações acumuladas",
+        },
+        {
+          value: "3",
+          label: "Migrations SQL validadas",
+        },
+        {
+          value: "32 s",
+          label: "Primeira execução do CI",
+        },
+      ],
+      ciUrl:
+        "https://github.com/dinhomendonca-spa/atende-ai/actions",
+      note:
+        "Resultados da revisão técnica: 23 testes unitários, 20 testes SQL e 27 verificações HTTP realizadas localmente. A demonstração pública utiliza dados fictícios e respostas simuladas, sem conexão com serviços reais. As integrações externas e migrations em produção ainda precisam de validação.",
     },
-  ],
-
-  technologies: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "Node.js",
-    "WhatsApp Cloud API",
-    "REST API",
-    "Inteligência Artificial",
-  ],
-
-  features: [
-    "Atendimento automatizado",
-    "Gerenciamento de conversas",
-    "Qualificação de leads",
-    "Integração com WhatsApp",
-    "Assistente virtual inteligente",
-    "Configuração de personalidade da IA",
-    "Monitoramento de mensagens",
-    "Histórico de atendimento",
-  ],
-
-  github:
-    "https://github.com/dinhomendonca-spa/atende-ai",
-
-  demo: "",
-
-  mobile: false,
-},
+  },
 
   {
     id: "criador-de-sites",

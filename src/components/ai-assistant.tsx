@@ -30,7 +30,7 @@ const knowledge = [
       "qualidade", "idempotencia", "concorrencia"
     ],
     answer:
-      "A versão de desenvolvimento do Lojas AI possui 116 testes unitários aprovados e 286 verificações acumuladas. O primeiro pipeline do GitHub Actions foi aprovado em 41 segundos, e a auditoria npm local não reportou vulnerabilidades. Consulte as evidências na seção de projetos. Esses resultados não representam garantia absoluta de segurança ou cobertura integral do código.",
+      "O Lojas AI possui 116 testes unitários aprovados e 286 verificações acumuladas. O Atende AI possui 43 testes versionados e 70 verificações acumuladas. As primeiras execuções do GitHub Actions foram aprovadas em 41 e 32 segundos, respectivamente. As últimas auditorias npm locais não reportaram vulnerabilidades. Consulte as evidências na seção de projetos. Esses resultados não representam garantia absoluta de segurança ou cobertura integral do código.",
   },
   {
     keywords: [
@@ -63,7 +63,7 @@ const knowledge = [
       "inteligencia artificial"
     ],
     answer:
-      "O Atende AI é um sistema de automação de atendimento pelo WhatsApp, com inteligência artificial, gerenciamento de conversas e qualificação de leads.",
+      "O Atende AI é um CRM inteligente desenvolvido com Next.js, TypeScript, PostgreSQL, Supabase, Python e Ollama. Sua versão de desenvolvimento possui autenticação administrativa, proteção criptográfica de webhooks, 43 testes versionados e 70 verificações acumuladas. A primeira execução do GitHub Actions foi aprovada em 32 segundos. A demonstração pública utiliza dados fictícios e respostas simuladas e está disponível em atende-ai-jadson.vercel.app.",
   },
   {
     keywords: [
@@ -124,6 +124,25 @@ function normalize(value: string) {
 
 function getAnswer(question: string) {
   const normalized = normalize(question);
+
+  // Priorizar perguntas sobre projetos específicos.
+
+  if (/\batende[\s-]*ai\b/.test(normalized)) {
+    const projeto = knowledge.find(
+      (item) => item.keywords.includes("atende")
+    );
+
+    if (projeto) return projeto.answer;
+  }
+
+  if (/\blojas[\s-]*ai\b/.test(normalized)) {
+    const projeto = knowledge.find(
+      (item) => item.keywords.includes("lojas")
+    );
+
+    if (projeto) return projeto.answer;
+  }
+
 
   const matches = knowledge
     .map((item) => ({

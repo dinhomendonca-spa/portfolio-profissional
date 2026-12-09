@@ -379,7 +379,7 @@ function ProjectCard({
             >
               <Globe size={18} />
 
-              Acessar sistema
+              {project.id === "atende-ai" ? "Ver demonstração" : "Acessar sistema"}
 
               <ArrowUpRight size={16} />
             </a>

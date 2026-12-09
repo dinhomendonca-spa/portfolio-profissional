@@ -128,9 +128,29 @@ As melhorias financeiras descritas pertencem à versão de desenvolvimento e ain
 
 ### Atende AI
 
-Plataforma de automação de atendimento pelo WhatsApp, gerenciamento de conversas, leads e assistentes virtuais.
+CRM inteligente para automação de atendimento comercial, gerenciamento de leads, integração com WhatsApp e inteligência artificial local.
 
-[Repositório](https://github.com/dinhomendonca-spa/atende-ai)
+A versão de desenvolvimento incorpora:
+
+- Autenticação administrativa com Supabase Auth.
+- Validação HMAC-SHA256 de webhooks.
+- Autenticação entre serviços internos.
+- RLS e restrição de privilégios no PostgreSQL.
+- Índices únicos e integridade referencial.
+- Três migrations validadas em PostgreSQL isolado.
+- 23 testes unitários aprovados.
+- 20 testes SQL aprovados.
+- 27 verificações HTTP realizadas localmente.
+- 70 verificações acumuladas.
+- Primeira execução do GitHub Actions aprovada em 32 segundos.
+
+[Demonstracao pública interativa](https://atende-ai-jadson.vercel.app)
+
+[Código-fonte atualizado](https://github.com/dinhomendonca-spa/atende-ai/tree/fix/atende-quality)
+
+[Evidências do GitHub Actions](https://github.com/dinhomendonca-spa/atende-ai/actions)
+
+A demonstração pública utiliza dados fictícios e respostas simuladas. As integrações reais e a aplicação das migrations em produção ainda precisam de validação.
 
 ### ConnectAI
 
@@ -180,7 +200,7 @@ O workflow do GitHub Actions está configurado para validar:
 4. Build de produção.
 5. TypeScript.
 
-A execução remota do pipeline será validada após a publicação da branch.
+O pipeline foi validado remotamente pelo GitHub Actions na branch principal.
 
 ## Limitações e evolução
 
