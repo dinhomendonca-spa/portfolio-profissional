@@ -238,26 +238,46 @@ export const projects: Project[] = [
   {
     id: "connect-ai",
     name: "ConnectAI",
-    category: "Aplicação Web",
+    category: "Comunicação e Produção Audiovisual",
     description:
-      "Aplicação web com autenticação de usuários e integração de serviços digitais.",
-
+      "Plataforma full stack de comunicação, colaboração e produção audiovisual, com arquitetura WebRTC, sinalização em tempo real, recursos de inteligência artificial e editor de vídeo no navegador. Inclui demonstração pública independente do backend.",
     images: [],
-
     technologies: [
+      "Next.js",
       "React",
       "TypeScript",
+      "Node.js",
+      "Socket.IO",
+      "WebRTC",
       "Supabase",
+      "PostgreSQL",
+      "FFmpeg.wasm",
+      "MediaRecorder",
+      "Tailwind CSS",
+      "GitHub Actions",
     ],
-
     features: [
-      "Autenticação",
-      "Banco de dados",
-      "Interface responsiva",
+      "Arquitetura de videoconferência WebRTC",
+      "Compartilhamento e gravação de tela",
+      "Editor audiovisual com exportação MP4",
+      "Processamento de mídia no navegador",
+      "Transcrição, tradução e relatórios de reuniões",
+      "Controle de acesso com Row Level Security",
+      "Validação de eventos e rate limiting Socket.IO",
+      "Testes automatizados e integração contínua",
     ],
-
-    github: "",
-    demo: "",
+    github: "https://github.com/dinhomendonca-spa/connect-ai/tree/fix/connectai-quality",
+    demo: "https://connect-ai-demo.vercel.app/",
     mobile: false,
+    quality: {
+      metrics: [
+        { value: "30", label: "Testes automatizados" },
+        { value: "36", label: "Verificações SQL" },
+        { value: "0", label: "Vulnerabilidades npm" },
+        { value: "6/6", label: "Tabelas com RLS" },
+      ],
+      ciUrl: "https://github.com/dinhomendonca-spa/connect-ai/actions/runs/48211315224",
+      note: "Demonstração pública com captura de tela, gravação e edição local. Chamadas remotas e serviços reais de IA não estão disponíveis na versão demonstrativa.",
+    },
   },
 ];

@@ -379,7 +379,7 @@ function ProjectCard({
             >
               <Globe size={18} />
 
-              {project.id === "atende-ai" ? "Ver demonstração" : "Acessar sistema"}
+              {(project.id === "atende-ai" || project.id === "connect-ai") ? "Ver demonstração" : "Acessar sistema"}
 
               <ArrowUpRight size={16} />
             </a>
@@ -470,3 +470,4 @@ export default function ProjectGallery() {
     </section>
   );
 }
+

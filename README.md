@@ -154,7 +154,30 @@ A demonstração pública utiliza dados fictícios e respostas simuladas. As int
 
 ### ConnectAI
 
-Aplicação web voltada à integração de serviços digitais e comunicação.
+Plataforma full stack de comunicação e produção audiovisual.
+
+- Videoconferência com arquitetura WebRTC e Socket.IO.
+- Compartilhamento de tela e gravação local.
+- Editor de vídeo com FFmpeg.wasm e exportação MP4.
+- Next.js, React, TypeScript, Node.js e Supabase.
+- 30 testes automatizados.
+- 36 verificações de privilégios PostgreSQL aprovadas.
+- 6 tabelas com RLS habilitado.
+- Zero vulnerabilidades na última auditoria npm.
+- Integração contínua com GitHub Actions.
+
+**Demonstração:** https://connect-ai-demo.vercel.app/
+
+**Studio:** https://connect-ai-demo.vercel.app/demo/studio/
+
+**Código-fonte:** https://github.com/dinhomendonca-spa/connect-ai/tree/fix/connectai-quality
+
+**CI:** https://github.com/dinhomendonca-spa/connect-ai/actions/runs/48211315224
+
+A demonstração executa captura, gravação e edição local
+no navegador. Chamadas remotas e serviços reais de IA
+não estão disponíveis na versão demonstrativa.
+
 
 ### Criador de Sites
 
@@ -224,3 +247,4 @@ Disponível para oportunidades de trabalho remoto.
 - [LinkedIn](https://www.linkedin.com/in/jadson-mendonca/)
 - [GitHub](https://github.com/dinhomendonca-spa)
 - [Portfólio](https://portfolio-profissional-gold.vercel.app/)
+
